@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {Keypair,Transaction} from '@solana/web3.js';
+import {buildLock,buildClaim,rawAmount,unsignedBase64,ata,PROGRAM} from '../worker/lock-instructions.mjs';
+const wallet=Keypair.generate().publicKey.toBase58(),mint={mint:'DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263',program:'spl-token',decimals:5,supply:'8799416400508161324',extensions:[],freeze:false},blockhash=Keypair.generate().publicKey.toBase58();
+const b=buildLock({wallet,mint,amount:'3000000.00001',start:1000,unlock:1000+2*86400+3*3600+17*60,blockhash});
+const ix=b.tx.instructions[1],data=new DataView(ix.data.buffer,ix.data.byteOffset,ix.data.byteLength);
+assert.equal(ix.programId.toBase58(),PROGRAM.toBase58());
+assert.deepEqual([...ix.data.subarray(0,8)],[181,155,104,183,182,128,35,47]);assert.equal(data.getBigUint64(16,true),185620n);assert.equal(data.getBigUint64(32,true),300000000001n);assert.equal(data.getBigUint64(40,true),0n);assert.equal(data.getBigUint64(48,true),0n);assert.equal(ix.data[56],0);assert.equal(ix.data[57],0);assert.equal(ix.keys[6].pubkey.toBase58(),wallet);assert.equal(b.source,ata(wallet,mint.mint).toBase58());assert.equal(b.destination,ata(b.escrow,mint.mint).toBase58());
+const tx=Transaction.from(Buffer.from(unsignedBase64(b.tx),'base64'));assert(tx.signatures.every(x=>x.signature===null));assert.equal(tx.instructions.length,2);
+assert.throws(()=>rawAmount('0.000001',5));assert.throws(()=>buildLock({wallet,mint:{...mint,freeze:true},amount:'1',start:1000,unlock:2000,blockhash}));assert.throws(()=>buildLock({wallet,mint,amount:'1',start:1000,unlock:900,blockhash}));
+const r={address:b.escrow,mint:mint.mint,recipient:wallet,isHard:true,cancelled:0,claimable:'300000000001',tokenProgramFlag:0};const c=buildClaim({wallet,mint,receipt:r,blockhash});assert.equal(c.tx.instructions[1].keys[4].pubkey.toBase58(),b.source);assert.equal(c.raw,b.raw);assert.throws(()=>buildClaim({wallet,mint,receipt:{...r,claimable:'0'},blockhash}));assert.throws(()=>buildClaim({wallet,mint,receipt:{...r,recipient:Keypair.generate().publicKey.toBase58()},blockhash}));
+console.log('PASS: exact token units, custom duration, sole recipient, immutable permissions, two permitted instructions, unsigned serialization, claim and invalid-input guards.');

@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';import {parseEscrow} from '../worker/index.js';import {summarizeForecast,mergeObservation} from '../worker/radar-math.mjs';
+const a=new Uint8Array(208);a.set([244,119,183,4,73,116,135,195]);a.fill(1,8,40);a.fill(2,40,72);a.fill(3,72,104);const d=new DataView(a.buffer);
+for(const [off,v] of [[144,1100],[152,60],[160,4000000],[168,1000000],[176,2],[184,1000000],[192,900],[200,0]])d.setBigUint64(off,BigInt(v),true);
+const rec={pubkey:'one',account:{owner:'LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn',data:[Buffer.from(a).toString('base64'),'base64']}};
+const r=summarizeForecast([rec,rec],parseEscrow,1130,[20,30,90]);
+assert.equal(r.count,1);assert.equal(r.alreadyClaimableRaw,'3000000');assert.equal(r.remainingRaw,'2000000');assert.deepEqual(r.newlyClaimableRaw,['0','1000000','2000000']);
+const empty=summarizeForecast([],parseEscrow,1140);assert.equal(empty.sourceStatus,'verified_empty');
+const partial=summarizeForecast([{...rec,account:{owner:'other',data:rec.account.data}}],parseEscrow,1141);assert.equal(partial.sourceStatus,'partial');assert.equal(partial.unsupported,1);
+const h=mergeObservation([r],{at:1131,sourceStatus:'unavailable'});assert.deepEqual(h.history,[r]);assert.equal(h.current,r);assert.equal(h.refreshStatus,'unavailable');
+assert.deepEqual(mergeObservation([r],partial).history,[r]);assert.equal(mergeObservation([r],empty).history.length,2);
+console.log('PASS: exact schedule vs remaining balance, existing claims excluded, duplicates, verified empty vs partial, failed refresh preserves history.');

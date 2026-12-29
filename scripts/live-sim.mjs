@@ -1,0 +1,26 @@
+import {buildLock,buildClaim,unsignedBase64,ata} from '../worker/lock-instructions.mjs';
+import {readFileSync} from 'node:fs';
+import {PublicKey} from '@solana/web3.js';
+const urls=['https://solana-rpc.publicnode.com','https://api.mainnet-beta.solana.com'];
+async function rpc(method,params){for(const url of urls){try{const r=await fetch(url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params}),signal:AbortSignal.timeout(15000)});let j=await r.json();if(j.error)throw Error(JSON.stringify(j.error));return j.result}catch(e){console.warn(method,url,e.message)}}throw Error('RPC failed')}
+const mint=process.argv[2]||'DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263';
+const m=(await rpc('getAccountInfo',[mint,{encoding:'jsonParsed'}])).value;
+const t={mint,program:m.data.program,decimals:m.data.parsed.info.decimals,supply:m.data.parsed.info.supply,freeze:!!m.data.parsed.info.freezeAuthority,extensions:[]};
+const snapshot=JSON.parse(readFileSync(new URL('../snapshot.json',import.meta.url),'utf8'));
+const receipts=snapshot[mint].receipts.filter(e=>BigInt(e.claimable||'0')>0n&&PublicKey.isOnCurve(new PublicKey(e.recipient).toBytes()));
+const owners=[...new Set(receipts.map(e=>e.recipient))];
+const ownerInfo=await rpc('getMultipleAccounts',[owners,{encoding:'base64'}]);
+const funded=owners.filter((a,i)=>ownerInfo.value[i]?.owner==='11111111111111111111111111111111'&&ownerInfo.value[i]?.lamports>5000000);
+const tokenInfo=await rpc('getMultipleAccounts',[funded.map(a=>ata(a,mint).toBase58()),{encoding:'jsonParsed'}]);
+const wallet=funded.find((a,i)=>BigInt(tokenInfo.value[i]?.data?.parsed?.info?.tokenAmount?.amount||'0')>=10n);
+if(!wallet)throw Error('No suitable public wallet for simulation');
+const blockhash=(await rpc('getLatestBlockhash',[{commitment:'confirmed'}])).value.blockhash;
+const start=Math.floor(Date.now()/1000),b=buildLock({wallet,mint:t,amount:'0.00001',start,unlock:start+86400,blockhash});
+console.log({wallet,escrow:b.escrow,raw:b.raw,source:b.source});
+const sim=await rpc('simulateTransaction',[unsignedBase64(b.tx),{encoding:'base64',sigVerify:false,replaceRecentBlockhash:true,commitment:'confirmed'}]);console.log(JSON.stringify(sim.value,null,2));if(sim.value.err)process.exitCode=1;
+import {parseEscrow} from '../worker/index.js';
+const candidate=receipts.find(e=>funded.includes(e.recipient));if(!candidate)throw Error('No funded claim recipient');
+const fresh=(await rpc('getAccountInfo',[candidate.address,{encoding:'base64'}])).value;
+const receipt=parseEscrow(candidate.address,fresh);
+const c=buildClaim({wallet:receipt.recipient,mint:t,receipt,blockhash});
+const claim=await rpc('simulateTransaction',[unsignedBase64(c.tx),{encoding:'base64',sigVerify:false,replaceRecentBlockhash:true,commitment:'confirmed'}]);console.log('CLAIM',JSON.stringify({err:claim.value.err,units:claim.value.unitsConsumed,logs:claim.value.logs,raw:c.raw,pre:claim.value.preTokenBalances,post:claim.value.postTokenBalances}));if(claim.value.err)process.exitCode=1;

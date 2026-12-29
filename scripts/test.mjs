@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import worker,{parseEscrow,rollup,b58,isAddress} from '../worker/index.js';
+const program='LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn';
+const a=new Uint8Array(208);a.set([244,119,183,4,73,116,135,195]);a.fill(1,8,40);a.fill(2,40,72);a.fill(3,72,104);
+const d=new DataView(a.buffer),write=(o,n)=>d.setBigUint64(o,BigInt(n),true);write(144,1100);write(152,60);write(160,4000000);write(168,1000000);write(176,2);write(184,0);write(192,900);write(200,0);
+const account=()=>({owner:program,data:[Buffer.from(a).toString('base64'),'base64']});
+const x=parseEscrow('receipt',account(),1000);assert.equal(x.future,'6000000');assert.equal(x.next,1100);assert(x.isHard);assert.equal(x.claimable,'0');assert.equal(x.mint,b58(a.slice(40,72)));
+const y=parseEscrow('receipt',account(),1130);assert.equal(y.future,'2000000');assert.equal(y.next,1160);assert.equal(y.claimable,'4000000');
+const end=parseEscrow('receipt',account(),1300);assert.equal(end.future,'0');assert.equal(end.claimable,'6000000');
+a[138]=1;const alter=parseEscrow('other',account(),1000);assert(!alter.isHard);a[138]=0;write(200,1050);const canceled=parseEscrow('cancel',account(),1000);assert.equal(canceled.future,'0');write(200,0);
+const o=rollup({mint:x.mint,decimals:6,price:2,supply:'100000000'},[x,alter,canceled,end]);assert.equal(o.locked,6);assert.equal(o.usd,12);assert.equal(o.escrows,1);assert.equal(o.supplyPct,6);assert.equal(o.lockers,1);
+assert.equal(parseEscrow('bad',{...account(),owner:'wrong'},1000),null);assert(isAddress(x.mint));assert(!isAddress('bad'));
+const html=await (await worker.fetch(new Request('https://example.test/'))).text();const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];new Function(script);assert(html.includes('Custom duration'));assert(html.includes('No funds move here.'));
+const health=await (await worker.fetch(new Request('https://example.test/health'))).json();assert.equal(health.mode,'read-only-simulation');
+assert.equal((await worker.fetch(new Request('https://example.test/api/locks?mint=bad'))).status,400);
+console.log('PASS: escrow discriminator and program, one-cliff and linear schedule math, cancelled/permission filtering, counted supply/value, browser script parse, read-only endpoint.');

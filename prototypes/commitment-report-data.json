@@ -1,0 +1,452 @@
+{
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "network": "Solana mainnet",
+  "program": "LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn",
+  "symbol": "BONK",
+  "decimals": 5,
+  "example": true,
+  "campaign": "BONK public lock report",
+  "versions": [
+    {
+      "id": "v1",
+      "asOf": "2026-12-28T22:02:40.687Z",
+      "raw": "353412571636023",
+      "rows": [
+        {
+          "escrow": "2jzb6UvRbhMjXKbaojjkBg94xDsvwP4kMuyVfRLcJDuw",
+          "recipient": "C6bYi2uuw8CZyx9hoLquvBViSa8dkyXFxy6Y4eHtpd9q",
+          "remainingRaw": "29757",
+          "claimableRaw": "70161"
+        },
+        {
+          "escrow": "G76cK7EbSNZwoqBcpa5xrgZiHy3SzdnCiENUxpuhvrzp",
+          "recipient": "36H5XzWknq2GKRqzcFiBNvQV9qvcjThp7WB3PfYoGtST",
+          "remainingRaw": "343783824",
+          "claimableRaw": "34116176"
+        },
+        {
+          "escrow": "B2639gpA3EbDZPptPtdF9tGxQPALih9pv67Kign3pVdX",
+          "recipient": "36H5XzWknq2GKRqzcFiBNvQV9qvcjThp7WB3PfYoGtST",
+          "remainingRaw": "454861082",
+          "claimableRaw": "45138918"
+        },
+        {
+          "escrow": "5qDQTU7znQMggw7kijernn7tfiaNp6W93mp1LyU6ZBZw",
+          "recipient": "FoFCD3uHSAx7rLCeGoq5zxA9iqDWLyw5HSQVzeYavDRa",
+          "remainingRaw": "409722196",
+          "claimableRaw": "90277804"
+        },
+        {
+          "escrow": "Bnko1mvoZJohYCd46CKSoxK4QrtwZ7nQmad43fKqs8d2",
+          "recipient": "B7dG2BAzppnAnNwcC6BNVY1t3kszua2cPfKp9mCVqswf",
+          "remainingRaw": "43749993",
+          "claimableRaw": "18749997"
+        },
+        {
+          "escrow": "H5GJ8eeWcLdELSczqo9cxBv58aqdvF4ZM6wrhzyQbPUg",
+          "recipient": "8tBDgXg5hSCzJdzp67whQS3i5ySWLDqDSmj9fF1frN46",
+          "remainingRaw": "4589966",
+          "claimableRaw": "3509995"
+        },
+        {
+          "escrow": "J9eR3U7eUXjU2hoEMgfbjDG9jhak6CPqmWWECScgU2pL",
+          "recipient": "GoJB8wzTfcjHX4zMns47vhbAHbLRsAp7ebWxDtRjhG8Q",
+          "remainingRaw": "800000000",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "Cm1S3TYqXwkaFHC2CT5Ab36iV4MPTp4fiVrcj9mJ9jQL",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "7302011184820",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "Bfsk2sjFpS33yoMKwdf2oXntM2H4ZUDTYjcPiQCTYZPn",
+          "recipient": "3uCHybAWh5w7a1hm2NbRBYuifmWoN5PVHw3X3Ajs1teN",
+          "remainingRaw": "20232867858260",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "B4JwHByP1S5sQAfLh5fNKWrUEbordMmTJwfrTZ3P65M8",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "5014353884505",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "FSskhfhhpok1NxoLowFkwetDcH9izedcfsXYXjodMtCi",
+          "recipient": "3uCHybAWh5w7a1hm2NbRBYuifmWoN5PVHw3X3Ajs1teN",
+          "remainingRaw": "18745141912660",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "C1KhwrMruyvYEdycBh29zEPQRt4T8GCTWYA7kSkoWkGQ",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "6425281782440",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "EPHB3MpHi8UDwr2pJSMSWxWwmZMXrW3A6jcsme5Uy9ty",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "6299448901580",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "2Po3E3gLSPwv4mavnFBGD5xkM7kVniCEsd4UCvphmQxG",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "18916823089660",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "HtWXjYu2L8SgHWy98VXbPRT8ok8dVMeUSHxhDqq48E63",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "87566258014140",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "EfxVrNbDNRQx8XFwfBuXM2WfytmHkAfKPusKUaUz8pkt",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "16208175693880",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "FdyRhQePm3jFERZR1VC69xr6HPqmT149bYQ1Na8xnYut",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "20648921935760",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "AVow5q7fPpTms4RJLHXqP2m9VeJCEKsixHPtXdGYwAGf",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "7940191763720",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "8iJnLoY4d8hnPGxKEP6k3KzFgh4Gupvsy7AQb68myAwF",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "15215743291040",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "4Aq6xAFZ8Av1eyF62RPR5dkmoasNLskirGSoEP6vzVtK",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "26020469039480",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "8HwB1wdFFq75PvVh8TYXexvR62sV638mEnbfSNYAVcfY",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "19553292328800",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "6ANJvHrsx2UgZGwaZAGmr3Y7h2LLoBS79z4Q6o5fg8Kg",
+          "recipient": "DoW5fdSMMf4msWRfS1qQ3ArYsaq3WXT2Gj7efb2ZtPUR",
+          "remainingRaw": "16015574560160",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "7nRLWyvzKXCNE8zfxJSYdAhWdqCHo47v56C46Nuk4pTb",
+          "recipient": "DoW5fdSMMf4msWRfS1qQ3ArYsaq3WXT2Gj7efb2ZtPUR",
+          "remainingRaw": "41886751320000",
+          "claimableRaw": "0"
+        },
+        {
+          "escrow": "8uakGxLbZCr4zgRJ6vxchDma9QJmYZ1g6BKWPuA1nced",
+          "recipient": "2V1yEfjDxcSreke3rFBJNMqoB82XuhBRTeY5MXVYR1bY",
+          "remainingRaw": "19419208338300",
+          "claimableRaw": "0"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "asOf": "2026-12-29T00:08:08.000Z",
+      "raw": "353412571635750",
+      "rows": [
+        {
+          "escrow": "2Po3E3gLSPwv4mavnFBGD5xkM7kVniCEsd4UCvphmQxG",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "18916823089660",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "2jzb6UvRbhMjXKbaojjkBg94xDsvwP4kMuyVfRLcJDuw",
+          "recipient": "C6bYi2uuw8CZyx9hoLquvBViSa8dkyXFxy6Y4eHtpd9q",
+          "remainingRaw": "29484",
+          "claimableRaw": "70434",
+          "deltaRaw": [
+            "273",
+            "1911",
+            "8190"
+          ]
+        },
+        {
+          "escrow": "4Aq6xAFZ8Av1eyF62RPR5dkmoasNLskirGSoEP6vzVtK",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "26020469039480",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "5qDQTU7znQMggw7kijernn7tfiaNp6W93mp1LyU6ZBZw",
+          "recipient": "FoFCD3uHSAx7rLCeGoq5zxA9iqDWLyw5HSQVzeYavDRa",
+          "remainingRaw": "409722196",
+          "claimableRaw": "90277804",
+          "deltaRaw": [
+            "0",
+            "0",
+            "3472222"
+          ]
+        },
+        {
+          "escrow": "6ANJvHrsx2UgZGwaZAGmr3Y7h2LLoBS79z4Q6o5fg8Kg",
+          "recipient": "DoW5fdSMMf4msWRfS1qQ3ArYsaq3WXT2Gj7efb2ZtPUR",
+          "remainingRaw": "16015574560160",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "7nRLWyvzKXCNE8zfxJSYdAhWdqCHo47v56C46Nuk4pTb",
+          "recipient": "DoW5fdSMMf4msWRfS1qQ3ArYsaq3WXT2Gj7efb2ZtPUR",
+          "remainingRaw": "41886751320000",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "8HwB1wdFFq75PvVh8TYXexvR62sV638mEnbfSNYAVcfY",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "19553292328800",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "8iJnLoY4d8hnPGxKEP6k3KzFgh4Gupvsy7AQb68myAwF",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "15215743291040",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "8uakGxLbZCr4zgRJ6vxchDma9QJmYZ1g6BKWPuA1nced",
+          "recipient": "2V1yEfjDxcSreke3rFBJNMqoB82XuhBRTeY5MXVYR1bY",
+          "remainingRaw": "19419208338300",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "AVow5q7fPpTms4RJLHXqP2m9VeJCEKsixHPtXdGYwAGf",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "7940191763720",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "B2639gpA3EbDZPptPtdF9tGxQPALih9pv67Kign3pVdX",
+          "recipient": "36H5XzWknq2GKRqzcFiBNvQV9qvcjThp7WB3PfYoGtST",
+          "remainingRaw": "454861082",
+          "claimableRaw": "45138918",
+          "deltaRaw": [
+            "0",
+            "0",
+            "1736111"
+          ]
+        },
+        {
+          "escrow": "B4JwHByP1S5sQAfLh5fNKWrUEbordMmTJwfrTZ3P65M8",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "5014353884505",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "Bfsk2sjFpS33yoMKwdf2oXntM2H4ZUDTYjcPiQCTYZPn",
+          "recipient": "3uCHybAWh5w7a1hm2NbRBYuifmWoN5PVHw3X3Ajs1teN",
+          "remainingRaw": "20232867858260",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "Bnko1mvoZJohYCd46CKSoxK4QrtwZ7nQmad43fKqs8d2",
+          "recipient": "B7dG2BAzppnAnNwcC6BNVY1t3kszua2cPfKp9mCVqswf",
+          "remainingRaw": "43749993",
+          "claimableRaw": "18749997",
+          "deltaRaw": [
+            "0",
+            "0",
+            "2083333"
+          ]
+        },
+        {
+          "escrow": "C1KhwrMruyvYEdycBh29zEPQRt4T8GCTWYA7kSkoWkGQ",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "6425281782440",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "Cm1S3TYqXwkaFHC2CT5Ab36iV4MPTp4fiVrcj9mJ9jQL",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "7302011184820",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "EPHB3MpHi8UDwr2pJSMSWxWwmZMXrW3A6jcsme5Uy9ty",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "6299448901580",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "EfxVrNbDNRQx8XFwfBuXM2WfytmHkAfKPusKUaUz8pkt",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "16208175693880",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "FSskhfhhpok1NxoLowFkwetDcH9izedcfsXYXjodMtCi",
+          "recipient": "3uCHybAWh5w7a1hm2NbRBYuifmWoN5PVHw3X3Ajs1teN",
+          "remainingRaw": "18745141912660",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "FdyRhQePm3jFERZR1VC69xr6HPqmT149bYQ1Na8xnYut",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "20648921935760",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "G76cK7EbSNZwoqBcpa5xrgZiHy3SzdnCiENUxpuhvrzp",
+          "recipient": "36H5XzWknq2GKRqzcFiBNvQV9qvcjThp7WB3PfYoGtST",
+          "remainingRaw": "343783824",
+          "claimableRaw": "34116176",
+          "deltaRaw": [
+            "0",
+            "0",
+            "1312152"
+          ]
+        },
+        {
+          "escrow": "H5GJ8eeWcLdELSczqo9cxBv58aqdvF4ZM6wrhzyQbPUg",
+          "recipient": "8tBDgXg5hSCzJdzp67whQS3i5ySWLDqDSmj9fF1frN46",
+          "remainingRaw": "4589966",
+          "claimableRaw": "3509995",
+          "deltaRaw": [
+            "0",
+            "0",
+            "134999"
+          ]
+        },
+        {
+          "escrow": "HtWXjYu2L8SgHWy98VXbPRT8ok8dVMeUSHxhDqq48E63",
+          "recipient": "52qwT6qwt181h2kW3bAYK5WF5eZgxpfuK64ny9rZZEoe",
+          "remainingRaw": "87566258014140",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "escrow": "J9eR3U7eUXjU2hoEMgfbjDG9jhak6CPqmWWECScgU2pL",
+          "recipient": "GoJB8wzTfcjHX4zMns47vhbAHbLRsAp7ebWxDtRjhG8Q",
+          "remainingRaw": "800000000",
+          "claimableRaw": "0",
+          "deltaRaw": [
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "alreadyClaimableRaw": "765780290344",
+      "newlyClaimableRaw": [
+        "273",
+        "1911",
+        "8747007"
+      ]
+    }
+  ],
+  "comparison": {
+    "newVisible": [],
+    "noLongerVisible": [],
+    "changed": [
+      {
+        "escrow": "2jzb6UvRbhMjXKbaojjkBg94xDsvwP4kMuyVfRLcJDuw",
+        "from": "29757",
+        "to": "29484"
+      }
+    ],
+    "deltaRaw": "-273"
+  },
+  "verifiedEntries": []
+}
