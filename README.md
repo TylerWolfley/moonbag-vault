@@ -60,4 +60,4 @@ The worker uses public Solana RPC and DEX Screener. No credentials are required 
 
 ## Status
 
-This is a development release, not an audited financial product. The source is private; no open-source license has been granted. Third-party dependencies retain their respective licenses.
+This is a development release, not an audited financial product. The source is published for transparency and review. No open-source license has been granted. Third-party dependencies retain their respective licenses.
